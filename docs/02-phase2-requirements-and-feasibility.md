@@ -5,7 +5,7 @@ This document summarizes the **Phase 2** requirements document for **TACOSA Book
 ---
 
 ## 1. Project Plan & Methodology
-Phase 2 notes that the system will be developed and implemented using the **FAST Methodology**, with scheduled activities spanning Scope Definition, Problem Analysis, Requirements Analysis, Logical Design, Decision Analysis, Physical Design & Integration, Construction & Testing, and Installation (add visual `docs/assets/phase2-gantt-schedule.png` if included).
+Phase 2 notes that the system will be developed and implemented using the **FAST Methodology**, with scheduled activities spanning Scope Definition, Problem Analysis, Requirements Analysis, Logical Design, Decision Analysis, Physical Design & Integration, Construction & Testing, and Installation (view visual `docs/assets/phase2-gantt`).
 
 ---
 
@@ -76,9 +76,9 @@ Phase 2 compared three candidate solutions across weighted criteria (`100%` tota
 ---
 
 ## 7. Use Cases & Fact-Finding Questionnaire
-Phase 2 defined use cases covering login, maintaining attractions/tourists/accommodations, reviewing accommodations/attractions, generating reports, and presenting top 5 accommodations by visits over a time period (add visual `docs/assets/phase2-use-case-diagram.png` if included).
+Phase 2 defined use cases covering login, maintaining attractions/tourists/accommodations, reviewing accommodations/attractions, generating reports, and presenting top 5 accommodations by visits over a time period (view visual `docs/assets/phase2-use-case-diagram.png`).
 
-An initial questionnaire collected **6 responses** as an early pilot sample (add visual `docs/assets/phase2-survey-charts.png` if included). Notable patterns among those 6 respondents included:
+An initial questionnaire collected **6 responses** as an early pilot sample. Notable patterns among those 6 respondents included:
 * Most traveled occasionally (`50%`) or rarely (`33.3%`), with `16.7%` traveling very often (monthly)
 * Half (`50%`) usually booked via online websites/apps, while `33.3%` booked directly through the business
 * `66.7%` rated booking accommodations and attractions in one system `5` out of `5`
