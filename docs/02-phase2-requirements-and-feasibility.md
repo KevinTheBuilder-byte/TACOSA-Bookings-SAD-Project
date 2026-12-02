@@ -5,7 +5,7 @@ This document summarizes the **Phase 2** requirements document for **TACOSA Book
 ---
 
 ## 1. Project Plan & Methodology
-Phase 2 notes that the system will be developed and implemented using the **FAST Methodology**, with scheduled activities spanning Scope Definition, Problem Analysis, Requirements Analysis, Logical Design, Decision Analysis, Physical Design & Integration, Construction & Testing, and Installation (view visual `docs/assets/phase2-gantt`).
+Phase 2 notes that the system will be developed and implemented using the **FAST Methodology**, with scheduled activities spanning Scope Definition, Problem Analysis, Requirements Analysis, Logical Design, Decision Analysis, Physical Design & Integration, Construction & Testing, and Installation (view visual `docs/assets/ghant`).
 
 ---
 
