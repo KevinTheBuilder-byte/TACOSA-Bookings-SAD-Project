@@ -92,6 +92,6 @@ Phase 1 included preliminary cost estimates (in ZAR) across a 7-user / 7-worker 
 
 ## 9. Internal Resources & Roles
 Phase 1 identified the following roles:
-* **System Owner / Sponsor:** Mrs. Linda Redelinghuys (Director)
+* **System Owner / Sponsor:** UNDISCLOSED
 * **Tourism Administrators:** Manage destinations, attractions, and bookings; update prices and availability
 * **Customer Support Staff:** Handle booking queries and complaints; assist tourists with reservations
