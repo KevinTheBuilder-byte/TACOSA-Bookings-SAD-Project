@@ -12,7 +12,7 @@ Phase 3 organized the system scope around:
 * Receiving booking payments and commission percentages
 * Reporting accommodations + attractions by rating per time period, top 5 accommodations per time period, and requesting reports
 
-*(Add visual `docs/assets/phase3-use-case-diagram.png` to display the Phase 3 use case diagram.)*
+*(View visual `docs/assets/phase3-use-case-diagram.png` to display the Phase 3 use case diagram.)*
 
 ---
 
@@ -21,7 +21,7 @@ Phase 3 and the system process diagrams model core workflows and database intera
 * **Booking & Maintenance Flows:** Tourist requests for accommodation or attraction bookings and tourist/attraction maintenance interacting with accommodation, attraction, room type, and booking records
 * **Payments, Commission & SQL Server Operations:** Tourist payment submission updating booking/transaction records, admin commission recording on transactions, and CRUD (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) interactions with SQL Server tables (`Tourists`, `CountryOfOrigin`, `Bookings`, `AccommodationBookings`, `Accommodations`, `Transaction`)
 
-*(Add visuals `docs/assets/phase3-process-models.png` and `docs/assets/latest-system-data-flows.png` if included.)*
+*(View visual `docs/assets/latest-DFD.png`. to display latest Data Flow Diagram/ Processes)*
 
 ---
 
@@ -41,4 +41,4 @@ In the latest SQL Server diagram, the schema evolved to center bookings around a
 * **`Attractions`:** `AttractionID` (PK), `AttractionName`, `AttractionDescription`, `AttractionLocation`, `AttractionAvailableYN`, `PricePerDay`, `AttractionCellNum`, `AttractionEmail`
 * **`Transactions`:** `TransactionID` (PK), `BookingID` (FK -> `Bookings`), `Amount`, `PaymentDate`, `PaymentMethod`, `Status`, `Commission`
 
-*(Add visual `docs/assets/latest-sql-server-er-diagram.png` to display the SQL Server ER diagram.)*
+*(View visual `docs/assets/latest-sql-server-er-diagram.png` to display the SQL Server ER diagram.)*
